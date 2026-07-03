@@ -1,0 +1,140 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+    <!-- Navbar -->
+
+    {% include 'includes/navbar.html' %}
+
+
+    <!-- About Section -->
+
+    <section class="about-section">
+
+        <h1>About Us</h1>
+
+        <h2>Our Story</h2>
+
+        <p>
+            HopeHands Foundation was established in 2010 by Sarah Johnson
+            and David Lee, two individuals driven by a shared vision of
+            creating a world where every person has access to basic
+            necessities and opportunities for a better life.
+
+            Their journey began with a small community project,
+            addressing immediate needs such as food and shelter for
+            underprivileged families.
+
+            Over the years, their dedication and the support of
+            countless volunteers and donors have transformed
+            HopeHands into a leading organization, impacting
+            thousands of lives across various communities.
+        </p>
+        <div class="about-image">
+
+            <img src="{% static 'images/banner.png' %}" alt="about image">
+
+        </div>
+
+    </section>
+    <!-- Vision & Mission -->
+
+<section class="vision-section">
+
+    <h2>Vision & Mission</h2>
+
+    <p>
+        Our vision is to build a world where every individual
+        has the opportunity to thrive, free from poverty and injustice.
+
+        We strive to empower communities, ensuring access to
+        essential resources and fostering sustainable development.
+
+        Our mission is to mobilize resources, engage volunteers,
+        and collaborate with partners to deliver impactful programs
+        that address the root causes of poverty and inequality.
+
+        We are committed to transparency, accountability,
+        and the ethical use of all resources entrusted to us.
+    </p>
+
+
+    <h2 class="values-title">Our Values</h2>
+
+    <div class="values-container">
+
+        <!-- Card 1 -->
+
+        <div class="value-card">
+
+            <div class="value-icon">
+                ❤
+            </div>
+
+            <h3>Compassion</h3>
+
+            <p>
+                We approach our work with empathy
+                and understanding, recognizing the
+                inherent dignity of every person.
+            </p>
+
+        </div>
+
+
+        <!-- Card 2 -->
+
+        <div class="value-card">
+
+            <div class="value-icon">
+                👥
+            </div>
+
+            <h3>Collaboration</h3>
+
+            <p>
+                We believe in the power of partnerships
+                and collective action to achieve lasting
+                change.
+            </p>
+
+        </div>
+
+
+        <!-- Card 3 -->
+
+        <div class="value-card">
+
+            <div class="value-icon">
+                🛡
+            </div>
+
+            <h3>Integrity</h3>
+
+            <p>
+                We uphold the highest standards of
+                honesty and ethical conduct in all our
+                endeavors.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+{% include 'includes/footer.html' %}
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HopeHands Foundation</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+     {% include 'includes/navbar.html' %}
+    <section class="contact-section">
+
+    <div class="contact-container">
+
+        <h1>Get in Touch With Us</h1>
+
+        <div class="contact-boxes">
+
+            <div class="contact-box">
+                <i class="fa-regular fa-envelope"></i>
+                <span>support@hopehands.org</span>
+            </div>
+
+            <div class="contact-box">
+                <i class="fa-solid fa-phone"></i>
+                <span>+91 98765 43210</span>
+            </div>
+
+            <div class="contact-box">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Chennai, India</span>
+            </div>
+
+        </div>
+
+
+
+        <!-- Small Map Image -->
+
+        <div class="map-container">
+
+            <img src="{% static 'images/map.jpg' %}" alt="">
+
+        </div>
+
+
+
+        <!-- Support Section -->
+
+        <div class="support-section">
+
+            <h2>Support & Trust</h2>
+
+            <p>
+                We believe in transparency, trust, and people-powered change.
+                Every volunteer helps us move closer to a better future.
+            </p>
+
+
+
+            <div class="support-cards">
+
+                <div class="support-card green">
+
+                    <i class="fa-regular fa-shield-heart"></i>
+
+                    <span>Trusted by Volunteers</span>
+
+                </div>
+
+
+
+                <div class="support-card blue">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <span>Community Support</span>
+
+                </div>
+
+
+
+                <div class="support-card red">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                    <span>Making a Difference</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+{% include 'includes/footer.html' %}
+
+</body>
+</html>

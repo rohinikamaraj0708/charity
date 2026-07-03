@@ -1,0 +1,113 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+ <!-- Navbar -->
+
+    {% include 'includes/navbar.html' %}
+
+    <section class="donation-section">
+
+    <div class="donation-container">
+
+        <h1>Make a Difference Today</h1>
+
+        <p class="donation-text">
+            Your generous donation will help us continue our mission to support communities in need.
+            Choose an amount below or enter a custom amount to make a secure donation.
+        </p>
+
+        <form id="donationForm">
+
+            <h2>Donor Information</h2>
+
+            <input type="text" placeholder="Name" required>
+
+            <input type="email" placeholder="Email" required>
+
+            <input type="text" placeholder="Address" required>
+
+
+
+            <h2>Select Donation Amount</h2>
+
+            <div class="amount-buttons">
+
+                <button type="button" onclick="setAmount(500)">₹500</button>
+
+                <button type="button" onclick="setAmount(1000)">₹1000</button>
+
+                <button type="button" onclick="setAmount(2000)">₹2000</button>
+
+                <button type="button" onclick="customAmount()">Custom</button>
+
+            </div>
+
+
+
+            <input type="number" id="amountInput" placeholder="Enter Amount" required>
+
+
+
+            <select required>
+                <option value="">Select a Cause</option>
+                <option>Education</option>
+                <option>Food Support</option>
+                <option>Medical Help</option>
+                <option>Animal Care</option>
+            </select>
+
+
+
+           <button type="button" class="donate-btn" onclick="validateDonationForm()">
+                Donate Securely
+            </button>
+
+            <p class="safe-text">
+                Your donation is safe with us. We use secure payment processing.
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
+{% include 'includes/footer.html' %}
+
+
+<script src="{% static 'js/script.js' %}"></script>
+<script>
+
+function validateDonationForm(){
+
+    let amount = document.getElementById("amountInput").value;
+
+    if(amount === ""){
+
+        alert("Please fill all fields");
+
+    }
+
+    else{
+
+        alert("Donation Successful ❤️");
+
+    }
+
+}
+
+</script>
+</body>
+</html>

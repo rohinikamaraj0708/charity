@@ -1,0 +1,201 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Causes</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body>
+     <!-- Navbar -->
+
+    {% include 'includes/navbar.html' %}
+
+
+<section class="causes-section" id="causes">
+
+    <div class="causes-container">
+
+        <h1>Our Causes</h1>
+
+        <p class="causes-text">
+            Explore the various initiatives and projects we are dedicated to supporting.
+            Your contribution can make a significant difference in the lives of those in need.
+        </p>
+
+
+
+        <div class="cause-card">
+
+            <div class="cause-image">
+
+                <img src="{% static 'images/healthcare.png' %}" alt="">
+
+            </div>
+
+
+
+            <div class="cause-content">
+
+                <h2>Healthcare for Children</h2>
+
+                <p>
+                    Many children lack access to basic healthcare, leading to preventable diseases
+                    and suffering. We aim to bridge this gap by providing comprehensive medical support.
+                </p>
+
+                <p>
+                    Your donation will help provide essential medical care, including surgeries,
+                    treatments, and rehabilitation, to children suffering from critical illnesses.
+                </p>
+
+
+
+                <a href="{% url 'donate' %}" class="donate-btn">
+                    Donate for this cause
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section>
+
+        <div class="cause-card">
+
+            <div class="cause-image">
+
+                <img src="{% static 'images/educations.png' %}" alt="">
+
+            </div>
+
+
+
+            <div class="cause-content">
+
+                <h2>Education for all</h2>
+
+                <p>
+                    Many children lack access to basic healthcare, leading to preventable diseases
+                    and suffering. We aim to bridge this gap by providing comprehensive medical support.
+                </p>
+
+                <p>
+                    Your donation will help provide essential medical care, including surgeries,
+                    treatments, and rehabilitation, to children suffering from critical illnesses.
+                </p>
+
+
+
+                <a href="{% url 'donate' %}" class="donate-btn">
+                    Donate for this cause
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+        <div class="cause-card">
+
+            <div class="cause-image">
+
+                <img src="{% static 'images/poverty.png' %}" alt="">
+
+            </div>
+
+
+
+            <div class="cause-content">
+
+                <h2>Poverty relief</h2>
+
+                <p>
+                    Many children lack access to basic healthcare, leading to preventable diseases
+                    and suffering. We aim to bridge this gap by providing comprehensive medical support.
+                </p>
+
+                <p>
+                    Your donation will help provide essential medical care, including surgeries,
+                    treatments, and rehabilitation, to children suffering from critical illnesses.
+                </p>
+
+
+
+                <a href="{% url 'donate' %}" class="donate-btn">
+                    Donate for this cause
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section>
+
+        <div class="cause-card">
+
+            <div class="cause-image">
+
+                <img src="{% static 'images/environment.png' %}" alt="">
+
+            </div>
+
+
+
+            <div class="cause-content">
+
+                <h2>Environment Sustainability</h2>
+
+                <p>
+                    protecting our plant to basic healthcare, leading to preventable diseases
+                    and suffering. We aim to bridge this gap by providing comprehensive medical support.
+                </p>
+
+                <p>
+                    Your donation will help provide essential medical care, including surgeries,
+                    treatments, and rehabilitation, to children suffering from critical illnesses.
+                </p>
+
+
+
+                <a href="{% url 'donate' %}" class="donate-btn">
+                    Donate for this cause
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+{% include 'includes/footer.html' %}
+
+</body>
+
+</html>
